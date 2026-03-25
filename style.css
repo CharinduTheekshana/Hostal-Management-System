@@ -1,0 +1,75 @@
+/* Summary cards */
+.fee-card {
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.fee-paid { background-color: #4CAF50; }   /* green */
+.fee-pending { background-color: #FFC107; color: black; } /* yellow */
+.fee-overdue { background-color: #F44336; } /* red */
+
+/* Status badges */
+.badge-paid { background-color: #4CAF50; color: white; padding: 3px 8px; border-radius: 12px; }
+.badge-pending { background-color: #FFC107; color: black; padding: 3px 8px; border-radius: 12px; }
+.badge-overdue { background-color: #F44336; color: white; padding: 3px 8px; border-radius: 12px; }
+
+/* Payment Instructions */
+.card-instructions { background-color: #17a2b8; color: white; padding: 15px; border-radius: 8px; }
+
+/* Table styling */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+table th, table td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+table th { background-color: #f2f2f2; }
+
+/* Footer */
+
+/* styles.css */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1; /* content area flexible */
+}
+
+footer {
+    background-color: #343a40; /* dark bg */
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* styles.css */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1; /* content area flexible */
+}
+
+footer {
+    background-color: #343a40; /* dark bg */
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.bg-brown {
+  background-color: #795548; /* brown shade */
+  color: white; /* text contrast */
+}
+
